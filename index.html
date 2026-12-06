@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonlight Lighter</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="description" content="Moonlight gas lighters, made in India since 2024. Slim 063 and windproof 028 lighters in many colours, and private-label OEM lighters. ISI marked, supplying all India, delivery in 5–7 days.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, premium, factory-proud. IDEA: a lighter on a night shelf under the moon.
+   PICTURE: a real 3D lighter turning in moonlight, which visitors recolour themselves.
+   COLOUR+TYPE: deep night violet, moon cream, one flame orange; Fraunces + Outfit.
+   LAYOUT: nav, hero with configurator, products, private label, enquiry, footer. */
+:root{color-scheme:dark;--bg:#0d0f1e;--bg2:#141733;--line:#2a2e52;--ink:#efe9da;--mute:#b3b2c6;--moon:#efe6cf;--flame:#ef6a1f;--tank:#2f6fd6;--guard:#c9ccd3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+a{color:var(--moon)}html{scroll-behavior:smooth;scroll-padding-top:72px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:none;font:600 16px Outfit,sans-serif;cursor:pointer}
+.btn.main{background:var(--flame);border-color:var(--flame);color:#1a0d06}
+:focus-visible{outline:2px solid var(--flame);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:rgba(13,15,30,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.logo{display:flex;align-items:flex-end;gap:14px;text-decoration:none;color:var(--ink);font:600 22px Fraunces,serif}
+.links{display:flex;flex-wrap:wrap;gap:22px;font-size:15px}.links a{color:var(--mute);text-decoration:none}.links a:hover{color:var(--ink)}
+@media(max-width:600px){.links{display:none}}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Moonlight home"><img src="logo.png" alt="MLE" style="height:45.5px;width:auto;margin-bottom:4.1px"><img src="wordmark.png" alt="moonlight" style="height:30px;width:auto"></a>
+  
+  <a class="btn main" href="https://docs.google.com/forms/d/e/1FAIpQLSf9uQ40iqTJJ6WmxloOcKwQiP-VzmHhK209S0NA_KQbAb52UQ/viewform" target="_blank" rel="noopener" style="min-height:44px;padding:0 20px">Get a quote</a>
+</div></header>
+
+<style>
+.hero{position:relative;padding:clamp(40px,7vw,96px) 0 clamp(48px,7vw,96px);overflow:hidden}
+.hero::before{content:"";position:absolute;width:620px;height:620px;right:-80px;top:-60px;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(239,230,207,.20),rgba(239,230,207,.05) 45%,transparent 70%)}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.kick{margin:0 0 14px;color:var(--flame);font-weight:600;font-size:15px}
+.hero h1{font-size:clamp(40px,6vw,68px)}
+.lede{margin:22px 0 32px;max-width:520px;color:var(--mute);font-size:18px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.stage{display:grid;place-items:center}
+.prod{position:relative;width:min(100%,360px);height:640px;perspective:1100px;display:grid;place-items:end center;touch-action:pan-y}
+.prod::after{content:"";position:absolute;bottom:14px;width:190px;height:30px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.7),transparent 70%)}
+.obj{position:relative;height:440px;aspect-ratio:235/817;margin-bottom:28px;transform-style:preserve-3d;transition:transform .25s ease-out;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{translate:0 -10px}}
+.lit{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 18px 24px rgba(0,0,0,.55))}
+.shine{position:absolute;inset:0;border-radius:10px;pointer-events:none;background:linear-gradient(var(--sa,100deg),rgba(255,255,255,0) 30%,rgba(255,255,255,.10) 48%,rgba(255,255,255,0) 62%);-webkit-mask:url(lighter.png) center/100% 100%;mask:url(lighter.png) center/100% 100%}
+.fl{position:absolute;left:-46%;bottom:97%;width:150%;translate:0 9%;transform-origin:50% 92%;pointer-events:none}
+.fl img{display:block;width:100%;animation:flick 2.6s ease-in-out infinite}
+.fl .g{position:absolute;inset:0;filter:blur(12px) brightness(1.3);opacity:.7;animation:flick 2.6s ease-in-out infinite reverse}
+.halo{position:absolute;left:50%;bottom:118%;width:260px;height:260px;margin-left:-130px;border-radius:50%;background:radial-gradient(rgba(255,150,60,.28),rgba(255,120,40,.08) 45%,transparent 70%);pointer-events:none;animation:pulse 1.6s ease-in-out infinite alternate}
+@keyframes flick{0%{transform:scale(1,1) skewX(0)}12%{transform:scale(.97,1.04) skewX(-1.5deg)}25%{transform:scale(1.02,.97) skewX(1deg)}40%{transform:scale(.98,1.06) skewX(-.5deg)}55%{transform:scale(1.01,.98) skewX(1.8deg)}70%{transform:scale(.96,1.05) skewX(-1deg)}85%{transform:scale(1.02,1) skewX(.6deg)}100%{transform:scale(1,1) skewX(0)}}
+@keyframes pulse{to{opacity:.7;transform:scale(.95)}}
+.hint{margin:0;font-size:14px;color:var(--mute);text-align:center}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}.prod{height:540px}.obj{height:360px}.hero::before{right:-260px}}
+</style>
+<section class="hero" id="top"><div class="wrap hgrid">
+  <div>
+    <p class="kick">Made in India</p>
+    <h1>Lighters that light first time, every time.</h1>
+    <p class="lede">We make gas lighters from start to finish in our own factory in India. Choose from slim and windproof models in many colours, or get your own brand made by the most trusted OEM manufacturer in India. Your secret is our secret.</p>
+    <p class="lede" style="margin-top:-18px;color:var(--ink);font-weight:500">Welcoming dealers, distributors and wholesalers.</p>
+    <div class="acts"><a class="btn main" href="https://docs.google.com/forms/d/e/1FAIpQLSf9uQ40iqTJJ6WmxloOcKwQiP-VzmHhK209S0NA_KQbAb52UQ/viewform" target="_blank" rel="noopener">Request a quote</a><a class="btn" href="#products">See products</a></div>
+  </div>
+  <div class="stage">
+    <div class="prod" id="prod" role="img" aria-label="Moonlight 063 slim lighter in black sparkle finish with a lit flame">
+      <div class="obj" id="obj">
+        <div class="halo"></div>
+        <div class="fl" id="fl"><img src="flame.png" alt=""><img class="g" src="flame.png" alt=""></div>
+        <img class="lit" src="lighter.png" alt="">
+        <div class="shine" id="shine"></div>
+      </div>
+    </div>
+    <p class="hint">Move your mouse or finger over the lighter</p>
+  </div>
+</div></section>
+
+<style>
+.trust{border-block:1px solid var(--line);background:var(--bg)}
+.trust ul{list-style:none;margin:0 auto;padding:18px max(5vw,16px);max-width:1200px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px}
+.trust li{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--ink)}
+.trust svg{flex:none}
+@media(max-width:600px){.trust ul{justify-content:flex-start}}
+</style>
+<section class="trust" aria-label="Why Moonlight"><ul>
+  <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Since 2024</li>
+  <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Supplying all India</li>
+  <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>ISI · DGFT · Make in India</li>
+  <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Delivery in 5–7 days</li>
+  <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M12 2c3 4 5 6.5 5 10a5 5 0 0 1-10 0c0-3.5 2-6 5-10z"/></svg>Bright colours. Steady flame.</li>
+</ul></section>
+
+<style>
+.band{padding:clamp(56px,8vw,104px) 0}.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.band h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:14px}.sub{color:var(--mute);max-width:560px;margin:0 0 40px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;perspective:1000px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:10px;transition:transform .35s,box-shadow .35s}
+.card:hover{transform:rotateX(4deg) rotateY(-5deg) translateY(-4px);box-shadow:0 24px 40px rgba(0,0,0,.35)}
+.card .tag{font-size:14px;color:var(--mute)}.card h3{font-size:28px}.card p{margin:0;color:var(--mute)}
+.card ul{margin:6px 0 0;padding-left:20px}.card .go{margin-top:auto;padding-top:10px;font-weight:600}
+.card.hl{border-color:var(--flame)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.tile{display:flex;align-items:center;gap:18px;padding:18px 22px;border:1px solid var(--line);border-radius:20px;background:var(--bg);text-decoration:none;color:var(--ink);transition:transform .3s,border-color .3s}
+.tile:hover{transform:translateY(-3px);border-color:var(--moon)}.tile.hl{border-color:var(--flame)}
+.tile img{height:96px;width:auto;max-width:130px;object-fit:contain}.tile small{display:block;color:var(--mute);font-size:14px}.tile b{font:400 24px Fraunces,serif}
+.intro{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center;margin-bottom:clamp(40px,5vw,64px)}
+.intro .pic{display:grid;place-items:center;min-height:260px}.intro .pic img{max-height:340px;width:auto;max-width:100%}
+.intro .tag{color:var(--flame);font-weight:600;font-size:15px}.intro h2{margin:6px 0 12px}.intro p{color:var(--mute);margin:0 0 14px}.intro ul{margin:0 0 22px;padding-left:20px}
+@media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}.intro .pic{min-height:0}.intro .pic img{max-height:240px}}
+.card .pic{height:190px;display:grid;place-items:center;margin:-8px 0 8px}.card .pic img{height:190px;width:auto;max-width:100%;object-fit:contain}
+</style>
+<section class="band alt" id="products"><div class="wrap">
+  <h2>Choose your lighter.</h2>
+  <p class="sub">Two best-selling models, plus custom lighters made for your brand.</p>
+  <div class="tiles">
+    <a class="tile" href="#slim"><img src="lighter-card.webp" alt="" width="235" height="817"><span><small>Model 063</small><b>Slim 78 mm</b></span></a>
+    <a class="tile" href="#u028"><img src="lighter028.webp" alt="" width="362" height="1200"><span><small>Model 028</small><b>Windproof</b></span></a>
+    <a class="tile hl" href="#custom"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.4" aria-hidden="true"><path d="M4 20h16M6 16l9-9 3 3-9 9H6z"/></svg><span><small>For brands</small><b>Custom &amp; private label</b></span></a>
+  </div>
+</div></section>
+
+<style>.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}.pill{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;font-size:15px}.pill i{width:14px;height:14px;border-radius:50%}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:6px;border:1px solid var(--line);border-radius:999px;width:fit-content;max-width:100%}
+.tabs button{min-height:44px;padding:0 20px;border:0;border-radius:999px;background:none;color:var(--mute);font:600 15px Outfit,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--flame);color:#1a0d06}
+.set{font:600 18px Outfit,sans-serif;margin:0 0 18px;color:var(--ink)}
+.big{display:block;width:100%;max-width:980px;height:auto;margin:0 auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}</style>
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:center}
+.feat img{width:100%;height:auto;display:block;border-radius:22px;border:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.specs{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.specs li{display:flex;gap:14px;align-items:flex-start;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.specs b{display:block;font-weight:600}.specs span{color:var(--mute);font-size:15px}
+.specs svg{flex:none;margin-top:3px}
+@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="slim"><div class="wrap">
+  <div class="intro">
+    <div class="pic"><img src="lighter-card.webp" alt="Moonlight 063 slim lighter, black sparkle" width="235" height="817" loading="lazy"></div>
+    <div>
+      <span class="tag">Model 063</span>
+      <h2>Slim 78 mm</h2>
+      <p>Slim, light and made for the pocket. The 063 has electric spark ignition, an adjustable flame and a glazed body in sparkle or transparent colours.</p>
+      <ul><li>Size: 78 × 20 × 12 mm</li><li>Electric spark ignition</li><li>Sparkle or transparent, 5 colours</li><li>Pack size: 1,000 pcs per carton</li></ul>
+      <div class="acts"><a class="btn main" href="https://docs.google.com/forms/d/e/1FAIpQLSf9uQ40iqTJJ6WmxloOcKwQiP-VzmHhK209S0NA_KQbAb52UQ/viewform" target="_blank" rel="noopener">Request a quote</a><a class="btn" href="#c063">See colours</a></div>
+    </div>
+  </div>
+  <div class="feat">
+    <img src="slim063.jpg" width="1400" height="934" alt="Moonlight 063 slim lighter in black sparkle finish, 78 mm tall, 20 mm wide and 12 mm deep, with electric spark and adjustable flame" loading="lazy">
+    <ul class="specs">
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><div><b>Electric spark</b><span>Lights with one press, no flint wheel.</span></div></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M12 22c4 0 7-3 7-7 0-5-7-13-7-13S5 10 5 15c0 4 3 7 7 7z"/></svg><div><b>Adjustable flame</b><span>Soft regular flame you can set higher or lower.</span></div></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg><div><b>Glazed body</b><span>Transparent tank with a sparkle finish, in many colours.</span></div></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14l-1.5 8 5-3 5 3-1.5-8"/></svg><div><b>100% quality inspected</b><span>Every lighter is checked before packing.</span></div></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M4 20h16M4 20V4M8 16V8M12 16V6M16 16v-4"/></svg><div><b>78 × 20 × 12 mm</b><span>Slim enough for a shirt pocket.</span></div></li>
+    </ul>
+  </div>
+  <div id="c063" style="margin-top:clamp(48px,6vw,80px)">
+  <h3 style="font-size:clamp(26px,3vw,34px);margin-bottom:10px">Colour options</h3>
+  <p class="sub" style="margin-bottom:24px">Five colours, each with a matching push button and a silver head. Choose a sparkle finish or plain transparent.</p>
+  <div class="tabs" role="tablist" aria-label="063 finishes">
+    <button type="button" role="tab" id="t-spk" aria-selected="true" aria-controls="p-spk">Sparkle</button>
+    <button type="button" role="tab" id="t-tr" aria-selected="false" aria-controls="p-tr">Transparent</button>
+  </div>
+  <div role="tabpanel" id="p-spk" aria-labelledby="t-spk">
+    <img src="model063-sparkle.webp" width="1100" height="624" alt="Moonlight 063 slim lighters with sparkle finish in blue, yellow, green, black and red" loading="lazy" class="big">
+    <div class="pills"><span class="pill"><i style="background:#2fb7e0"></i>Blue</span><span class="pill"><i style="background:#f2e32a"></i>Yellow</span><span class="pill"><i style="background:#2fc12f"></i>Green</span><span class="pill"><i style="background:#3a3430"></i>Black</span><span class="pill"><i style="background:#ee2350"></i>Red</span></div>
+  </div>
+  <div role="tabpanel" id="p-tr" aria-labelledby="t-tr" hidden>
+    <img src="model063-clear.webp" width="1100" height="620" alt="Moonlight 063 slim lighters in plain transparent blue, yellow, green, black and red" loading="lazy" class="big">
+    <div class="pills"><span class="pill"><i style="background:#2fb7e0"></i>Blue</span><span class="pill"><i style="background:#f2e32a"></i>Yellow</span><span class="pill"><i style="background:#2fc12f"></i>Green</span><span class="pill"><i style="background:#3a3430"></i>Black</span><span class="pill"><i style="background:#ee2350"></i>Red</span></div>
+  </div>
+  </div>
+</div></section>
+
+
+<section class="band alt" id="u028"><div class="wrap">
+  <div class="intro">
+    <div class="pic"><img src="lighter028.webp" alt="Moonlight 028 windproof lighter in transparent yellow" width="362" height="1200" loading="lazy"></div>
+    <div>
+      <span class="tag">Model 028</span>
+      <h2>Windproof</h2>
+      <p>Built for the outdoors. The 028’s blue jet flame stays lit in the wind, and its clear body shows the gas level at a glance. Also available in multiple sticker designs.</p>
+      <ul><li>Size: 80 × 20 × 12 mm</li><li>Blue jet flame, adjustable, electric spark ignition</li><li>5 transparent colours, or white with sticker designs</li><li>Pack size: 1,000 pcs per carton</li></ul>
+      <div class="acts"><a class="btn main" href="https://docs.google.com/forms/d/e/1FAIpQLSf9uQ40iqTJJ6WmxloOcKwQiP-VzmHhK209S0NA_KQbAb52UQ/viewform" target="_blank" rel="noopener">Request a quote</a><a class="btn" href="#m028">See colours</a></div>
+    </div>
+  </div>
+  <div class="feat">
+    <img src="info028.jpg" width="1400" height="933" alt="Moonlight 028 windproof lighter in transparent yellow, 80 mm tall, 20 mm wide and 12 mm deep, with blue jet flame, adjustable flame and electric spark ignition" loading="lazy">
+    <ul class="specs">
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M12 22c3 0 5-2 5-5 0-4-5-11-5-15 0 4-5 11-5 15 0 3 2 5 5 5z"/></svg><div><b>Blue jet flame</b><span>A focused, hot flame that is easy to aim.</span></div></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M12 22c4 0 7-3 7-7 0-5-7-13-7-13S5 10 5 15c0 4 3 7 7 7z"/></svg><div><b>Adjustable flame</b><span>Set the flame higher or lower as you need.</span></div></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h8"/></svg><div><b>Windproof</b><span>Keeps burning outdoors and in the wind.</span></div></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><div><b>Electric spark ignition</b><span>Lights with one press.</span></div></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg><div><b>Transparent glazed body</b><span>Shows the gas level at a glance.</span></div></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14l-1.5 8 5-3 5 3-1.5-8"/></svg><div><b>100% quality inspected</b><span>Every lighter is checked before packing.</span></div></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.8" aria-hidden="true"><path d="M4 20h16M4 20V4M8 16V8M12 16V6M16 16v-4"/></svg><div><b>80 × 20 × 12 mm</b><span>Fits easily in a pocket.</span></div></li>
+    </ul>
+  </div>
+  <div id="m028" style="margin-top:clamp(48px,6vw,80px)">
+  <h3 style="font-size:clamp(26px,3vw,34px);margin-bottom:10px">Colour options</h3>
+  <p class="sub" style="margin-bottom:24px">Transparent bodies in five bright colours, or white bodies with sticker designs.</p>
+  <div class="tabs" role="tablist" aria-label="028 styles">
+    <button type="button" role="tab" id="t-clr" aria-selected="true" aria-controls="p-clr">Transparent colours</button>
+    <button type="button" role="tab" id="t-crd" aria-selected="false" aria-controls="p-crd">Sticker designs</button>
+  </div>
+  <div role="tabpanel" id="p-clr" aria-labelledby="t-clr">
+    <img src="model028.webp" width="1100" height="728" alt="Moonlight 028 windproof lighters in transparent purple, green, yellow, red and blue" loading="lazy" class="big">
+    <div class="pills">
+      <span class="pill"><i style="background:#9b3fe0"></i>Purple</span><span class="pill"><i style="background:#3fd42a"></i>Green</span><span class="pill"><i style="background:#f2e32a"></i>Yellow</span><span class="pill"><i style="background:#ef2b2b"></i>Red</span><span class="pill"><i style="background:#3cb8e6"></i>Blue</span>
+    </div>
+  </div>
+  <div role="tabpanel" id="p-crd" aria-labelledby="t-crd" hidden>
+    <h4 class="set">Design 1 · Playing cards</h4>
+    <img src="model028-cards.webp" width="1100" height="714" alt="Moonlight 028 windproof lighters in white with Joker, Queen of spades, Jack of diamonds, Ace of spades and King of clubs sticker designs" loading="lazy" class="big">
+    <div class="pills">
+      <span class="pill">Joker</span><span class="pill">Q ♠ Queen</span><span class="pill">J ♦ Jack</span><span class="pill">A ♠ Ace</span><span class="pill">K ♣ King</span>
+    </div>
+    <h4 class="set" style="margin-top:56px">Design 2 · Apple</h4>
+    <img src="model028-apple.webp" width="1100" height="710" alt="Moonlight 028 windproof lighters in white with apple sticker design in red, gold, green, blue and black" loading="lazy" class="big">
+    <div class="pills">
+      <span class="pill"><i style="background:#d0144a"></i>Red</span><span class="pill"><i style="background:#c49a3a"></i>Gold</span><span class="pill"><i style="background:#2fb35e"></i>Green</span><span class="pill"><i style="background:#3a2fae"></i>Blue</span><span class="pill"><i style="background:#1a1a1a;border:1px solid #555"></i>Black</span>
+    </div>
+  </div>
+  </div>
+</div></section>
+
+
+
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+.steps li{border-top:1px solid var(--line);padding-top:20px}.steps b{display:block;font:600 19px Outfit,sans-serif;margin-bottom:6px}.steps p{margin:0;color:var(--mute)}
+.steps svg{display:block;margin-bottom:14px}
+</style>
+<section class="band" id="custom"><div class="wrap">
+  <h2>Your brand on the lighters.</h2>
+  <p class="sub">Send your logo and colours. We make a sample, produce in batches in our own factory, and pack it your way.</p>
+  <ol class="steps">
+    <li><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.6" aria-hidden="true"><path d="M4 20h16M6 16l9-9 3 3-9 9H6z"/></svg><b>Share your design</b><p>Send your logo, colours and the quantity you need.</p></li>
+    <li><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.6" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><b>Approve a sample</b><p>We make a sample lighter for you to check.</p></li>
+    <li><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.6" aria-hidden="true"><path d="M3 20V9l5 3V9l5 3V6h8v14z"/></svg><b>We produce</b><p>Moulding, welding, gas filling and checks in our factory.</p></li>
+    <li><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.6" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8"/></svg><b>Packed &amp; dispatched</b><p>In trays or in your own cartons, ready to ship.</p></li>
+  </ol>
+</div></section>
+
+<style>
+.eg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:start}
+.qcard{display:grid;gap:16px;justify-items:start;background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:32px}
+.qcard .btn{width:100%}
+label{display:grid;gap:6px;font-size:14px;color:var(--mute)}
+input,select,textarea{font:16px Outfit,sans-serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+textarea{min-height:96px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.info p{margin:0 0 10px}.info b{color:var(--ink)}
+.note{font-size:14px;color:var(--mute);margin:0}
+@media(max-width:760px){.eg,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="enquiry"><div class="wrap eg">
+  <div class="info">
+    <h2>Ready to order?</h2>
+    <p class="sub" style="margin-bottom:28px">Tell us the model, colours and quantity. Fill the inquiry form and we’ll send you a quote.</p>
+    <p><b>Delivery:</b> 5–7 days · Supplying all India</p>
+    <p><b>WhatsApp / phone:</b> <a href="https://wa.me/918588858874" target="_blank" rel="noopener">+91 85888 58874</a> · <a href="https://wa.me/918588858890" target="_blank" rel="noopener">+91 85888 58890</a></p>
+    <p><b>Email:</b> <a href="mailto:inquiry@moonlightlighter.com">inquiry@moonlightlighter.com</a></p>
+    <p><b>Factory:</b> New Delhi, India</p>
+    <p><b>GSTIN:</b> 07ACDFM1252D1ZP</p>
+    <div style="display:flex;align-items:center;gap:18px;margin-top:22px;padding:16px 18px;border:1px solid var(--line);border-radius:16px;width:fit-content;max-width:100%">
+      <img src="isi.png" alt="ISI mark, IS/ISO 9994, licence CM/L-8530138817" width="318" height="360" style="height:96px;width:auto">
+      <div><b style="display:block">ISI certified</b><span style="color:var(--mute);font-size:15px">IS/ISO 9994 · Licence CM/L-8530138817</span></div>
+    </div>
+  </div>
+  <div class="qcard">
+    <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#ef6a1f" stroke-width="1.6" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>
+    <h3 style="font-size:28px;margin:0">Inquiry form</h3>
+    <p style="margin:0;color:var(--mute)">Share your details, the models, colours and quantity you need. It takes about a minute, and our team will get back to you with a quote.</p>
+    <a class="btn main" href="https://docs.google.com/forms/d/e/1FAIpQLSf9uQ40iqTJJ6WmxloOcKwQiP-VzmHhK209S0NA_KQbAb52UQ/viewform" target="_blank" rel="noopener">Fill the inquiry form</a>
+  </div>
+</div></section>
+
+<footer style="border-top:1px solid var(--line);padding:26px 0;font-size:14px;color:var(--mute)"><div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px">
+  <span style="display:flex;align-items:flex-end;gap:12px"><img src="logo.png" alt="MLE" style="height:34px;width:auto;margin-bottom:3.1px"><img src="wordmark.png" alt="moonlight" style="height:22.5px;width:auto"></span><span>© <span id="yr"></span> MOONLIGHT TECHNOLOGY LLP · moonlightlighter.com</span><span style="display:flex;align-items:center;gap:10px"><img src="isi.png" alt="ISI mark" style="height:40px;width:auto">MOONLIGHT TECHNOLOGY LLP · GSTIN 07ACDFM1252D1ZP · ISI licence CM/L-8530138817</span>
+</div></footer>
+
+<script>
+{
+  // Put your WhatsApp number here: country code + number, digits only, e.g. 919812345678
+  const WHATSAPP = '918588858890';
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // 3D tilt: lighter turns toward the pointer, flame leans against the movement
+  const prod = document.getElementById('prod'), obj = document.getElementById('obj'), fl = document.getElementById('fl'), sh = document.getElementById('shine');
+  let lastX = null, lean = 0;
+  function move(cx, cy){
+    const r = prod.getBoundingClientRect();
+    const dx = (cx - r.left) / r.width - .5, dy = (cy - r.top) / r.height - .5;
+    obj.style.transform = `rotateY(${dx * 34}deg) rotateX(${-dy * 16}deg)`;
+    sh.style.setProperty('--sa', (100 + dx * 70) + 'deg');
+    if (lastX !== null) lean = Math.max(-14, Math.min(14, lean - (cx - lastX) * .6));
+    lastX = cx;
+  }
+  prod.addEventListener('pointermove', e => move(e.clientX, e.clientY));
+  prod.addEventListener('pointerleave', () => { obj.style.transform = ''; lastX = null; });
+  (function settle(){ lean *= .9; fl.style.transform = `rotate(${lean}deg)`; requestAnimationFrame(settle); })();
+  // colour option tabs (each set works on its own)
+  document.querySelectorAll('[role=tablist]').forEach(list => {
+    const tabs = [...list.querySelectorAll('[role=tab]')];
+    tabs.forEach(t => t.addEventListener('click', () => tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); document.getElementById(x.getAttribute('aria-controls')).hidden = !on; })));
+  });
+
+}
+</script>
+</body>
+</html>
