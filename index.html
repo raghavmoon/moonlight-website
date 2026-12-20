@@ -16,7 +16,7 @@
 <meta name="description" content="Moonlight is a gas lighter manufacturer in New Delhi, India. Electronic slim (063) and windproof (028) lighters in many colours, plus OEM / private label lighters for dealers, distributors and brands. ISI certified, supplying all India, delivery in 5–7 days.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Outfit:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: calm, premium, factory-proud. IDEA: a lighter on a night shelf under the moon.
    PICTURE: a real 3D lighter turning in moonlight, which visitors recolour themselves.
@@ -32,6 +32,14 @@ a{color:var(--moon)}html{scroll-behavior:smooth;scroll-padding-top:72px}
 .btn.main{background:var(--flame);border-color:var(--flame);color:#1a0d06}
 :focus-visible{outline:2px solid var(--flame);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+html[lang=hi] body,html[lang=hi] .btn,html[lang=hi] .kick,html[lang=hi] .tabs button,html[lang=hi] .set{font-family:Outfit,"Noto Sans Devanagari",sans-serif}
+html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] h3,html[lang=hi] .tile b,html[lang=hi] .asm-cap b{font-family:Fraunces,"Noto Serif Devanagari",serif;line-height:1.3}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.lang button{min-height:36px;min-width:44px;padding:0 12px;border:0;border-radius:999px;background:none;color:var(--mute);font:600 14px Outfit,"Noto Sans Devanagari",sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--moon);color:#141733}
+.navr{display:flex;align-items:center;gap:10px}
+.btn.wab{background:#25d366;border-color:#25d366;color:#06301a;gap:8px}
+@media(max-width:600px){.navr .wab span{display:none}.navr .wab{padding:0 12px!important}}
 </style>
 </head>
 <body>
@@ -46,7 +54,9 @@ a{color:var(--moon)}html{scroll-behavior:smooth;scroll-padding-top:72px}
 <header class="nav"><div class="wrap">
   <a class="logo" href="#top" aria-label="Moonlight home"><img src="logo.png" alt="MLE" style="height:45.5px;width:auto;margin-bottom:4.1px"><img src="wordmark.png" alt="moonlight" style="height:30px;width:auto"></a>
   
+  <div class="navr"><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="hi" aria-pressed="false" lang="hi">हिंदी</button></div>
   <a class="btn main" href="https://docs.google.com/forms/d/e/1FAIpQLSf9uQ40iqTJJ6WmxloOcKwQiP-VzmHhK209S0NA_KQbAb52UQ/viewform" target="_blank" rel="noopener" style="min-height:44px;padding:0 20px">Get a quote</a>
+  <a class="btn wab" href="https://wa.me/918588858874?text=Hi%20Moonlight%2C%20I%20want%20a%20quote%20for%20lighters." target="_blank" rel="noopener" style="min-height:44px;padding:0 18px" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3z"/><path fill="#25d366" d="M22.6 19.1c-.4-.2-2.1-1-2.4-1.1-.3-.1-.6-.2-.8.2-.2.4-.9 1.1-1.1 1.3-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.6.1-.3 0-.5 0-.7l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-1 .5-.3.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.2 2.6 4 6.4 5.6 2.5 1 3.4 1.1 4.7.9.8-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.4-.3-.8-.5z"/></svg><span>WhatsApp</span></a></div>
 </div></header>
 
 <style>
@@ -147,7 +157,17 @@ a{color:var(--moon)}html{scroll-behavior:smooth;scroll-padding-top:72px}
 </div></section>
 
 <style>.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}.pill{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;font-size:15px}.pill i{width:14px;height:14px;border-radius:50%}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:6px;border:1px solid var(--line);border-radius:999px;width:fit-content;max-width:100%}
+.tabrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 28px}
+.tabhint{display:inline-flex;align-items:center;gap:8px;color:var(--flame);font-weight:600;font-size:15px;transition:opacity .3s}
+.tabhint svg{animation:nudge 1s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(-6px)}}
+@keyframes nudgeup{0%,100%{transform:rotate(90deg) translateX(0)}50%{transform:rotate(90deg) translateX(-6px)}}
+@media(max-width:600px){.tabhint svg{animation:nudgeup 1s ease-in-out infinite}}
+.tabrow.seen .tabhint{opacity:0;pointer-events:none}
+.tabs button[aria-selected=false]{position:relative}
+.tabrow:not(.seen) .tabs button[aria-selected=false]{box-shadow:0 0 0 2px var(--flame);animation:ring 1.6s ease-in-out infinite}
+@keyframes ring{50%{box-shadow:0 0 0 5px rgba(239,106,31,.25)}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:6px;border:1px solid var(--line);border-radius:999px;width:fit-content;max-width:100%}
 .tabs button{min-height:44px;padding:0 20px;border:0;border-radius:999px;background:none;color:var(--mute);font:600 15px Outfit,sans-serif;cursor:pointer}
 .tabs button[aria-selected=true]{background:var(--flame);color:#1a0d06}
 .set{font:600 18px Outfit,sans-serif;margin:0 0 18px;color:var(--ink)}
@@ -201,7 +221,7 @@ a{color:var(--moon)}html{scroll-behavior:smooth;scroll-padding-top:72px}
       const f=cl((p-0.72)/0.1);els.forEach(el=>el.style.opacity=1-f);fin.style.opacity=f;
       st.style.transform='rotateY('+(lp(-22,0,ea(cl(p/0.7)))+Math.sin(p*Math.PI)*6)+'deg) scale('+lp(.92,1,ea(cl(p/0.7)))+')';
       const j=cl((p-0.86)/0.08);jet.style.opacity=j;jet.style.transform='scale('+(0.4+0.6*j)+')';
-      const s=p<0.12?0:p<0.72?1:p<0.86?2:3;hd.textContent=TX[s];pp.textContent=TP[s];}
+      const s=p<0.12?0:p<0.72?1:p<0.86?2:3;hd.textContent=(window.tr||(x=>x))(TX[s]);pp.textContent=(window.tr||(x=>x))(TP[s]);}
     requestAnimationFrame(fr);}
   requestAnimationFrame(fr);
   }
@@ -219,9 +239,12 @@ a{color:var(--moon)}html{scroll-behavior:smooth;scroll-padding-top:72px}
   <div id="c063" style="margin-top:clamp(48px,6vw,80px)">
   <h3 style="font-size:clamp(26px,3vw,34px);margin-bottom:10px">Colour options</h3>
   <p class="sub" style="margin-bottom:24px">Five colours, each with a matching push button and a silver head. Choose a sparkle finish or plain transparent.</p>
+  <div class="tabrow">
   <div class="tabs" role="tablist" aria-label="063 finishes">
     <button type="button" role="tab" id="t-spk" aria-selected="true" aria-controls="p-spk">Sparkle</button>
     <button type="button" role="tab" id="t-tr" aria-selected="false" aria-controls="p-tr">Transparent</button>
+  </div>
+  <span class="tabhint"><svg width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 7H2M8 1L2 7l6 6"/></svg><span>Tap to see transparent colours</span></span>
   </div>
   <div role="tabpanel" id="p-spk" aria-labelledby="t-spk">
     <img src="model063-sparkle.webp" width="1100" height="624" alt="Moonlight 063 slim lighters with sparkle finish in blue, yellow, green, black and red" loading="lazy" class="big">
@@ -305,7 +328,7 @@ a{color:var(--moon)}html{scroll-behavior:smooth;scroll-padding-top:72px}
       const f=cl((p-0.72)/0.1);els.forEach(el=>el.style.opacity=1-f);fin.style.opacity=f;
       st.style.transform='rotateY('+(lp(-22,0,ea(cl(p/0.7)))+Math.sin(p*Math.PI)*6)+'deg) scale('+lp(.92,1,ea(cl(p/0.7)))+')';
       const j=cl((p-0.86)/0.08);jet.style.opacity=j;jet.style.transform='scaleY('+(0.3+0.7*j)+')';
-      const s=p<0.12?0:p<0.72?1:p<0.86?2:3;hd.textContent=['The parts','Coming together','Assembled','Lit and windproof'][s];pp.textContent=['Seven parts go into every Moonlight 028. Each one is checked before assembly.','The gas tank, igniter, valve, lever, button and hood are fitted together in our own factory.','A finished Moonlight 028, ready for gas filling and testing.','A blue jet flame that keeps burning in the wind.'][s];
+      const s=p<0.12?0:p<0.72?1:p<0.86?2:3;hd.textContent=(window.tr||(x=>x))(['The parts','Coming together','Assembled','Lit and windproof'][s]);pp.textContent=(window.tr||(x=>x))(['Seven parts go into every Moonlight 028. Each one is checked before assembly.','The gas tank, igniter, valve, lever, button and hood are fitted together in our own factory.','A finished Moonlight 028, ready for gas filling and testing.','A blue jet flame that keeps burning in the wind.'][s]);
       }
     requestAnimationFrame(fr);}
   requestAnimationFrame(fr);
@@ -326,9 +349,12 @@ a{color:var(--moon)}html{scroll-behavior:smooth;scroll-padding-top:72px}
   <div id="m028" style="margin-top:clamp(48px,6vw,80px)">
   <h3 style="font-size:clamp(26px,3vw,34px);margin-bottom:10px">Colour options</h3>
   <p class="sub" style="margin-bottom:24px">Transparent bodies in five bright colours, or white bodies with sticker designs.</p>
+  <div class="tabrow">
   <div class="tabs" role="tablist" aria-label="028 styles">
     <button type="button" role="tab" id="t-clr" aria-selected="true" aria-controls="p-clr">Transparent colours</button>
     <button type="button" role="tab" id="t-crd" aria-selected="false" aria-controls="p-crd">Sticker designs</button>
+  </div>
+  <span class="tabhint"><svg width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 7H2M8 1L2 7l6 6"/></svg><span>Tap to see sticker designs</span></span>
   </div>
   <div role="tabpanel" id="p-clr" aria-labelledby="t-clr">
     <img src="model028.webp" width="1100" height="728" alt="Moonlight 028 windproof lighters in transparent purple, green, yellow, red and blue" loading="lazy" class="big">
@@ -423,6 +449,7 @@ textarea{min-height:96px;resize:vertical}
     <h3 style="font-size:28px;margin:0">Inquiry form</h3>
     <p style="margin:0;color:var(--mute)">Share your details, the models, colours and quantity you need. It takes about a minute, and our team will get back to you with a quote.</p>
     <a class="btn main" href="https://docs.google.com/forms/d/e/1FAIpQLSf9uQ40iqTJJ6WmxloOcKwQiP-VzmHhK209S0NA_KQbAb52UQ/viewform" target="_blank" rel="noopener">Fill the inquiry form</a>
+    <a class="btn wab" href="https://wa.me/918588858874?text=Hi%20Moonlight%2C%20I%20want%20a%20quote%20for%20lighters." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3z"/><path fill="#25d366" d="M22.6 19.1c-.4-.2-2.1-1-2.4-1.1-.3-.1-.6-.2-.8.2-.2.4-.9 1.1-1.1 1.3-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.6.1-.3 0-.5 0-.7l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-1 .5-.3.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.2 2.6 4 6.4 5.6 2.5 1 3.4 1.1 4.7.9.8-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.4-.3-.8-.5z"/></svg><span>Chat on WhatsApp</span></a>
   </div>
 </div></section>
 
@@ -453,6 +480,7 @@ textarea{min-height:96px;resize:vertical}
   // colour option tabs (each set works on its own)
   document.querySelectorAll('[role=tablist]').forEach(list => {
     const tabs = [...list.querySelectorAll('[role=tab]')];
+    tabs.forEach(t => t.addEventListener('click', () => (list.closest('.tabrow')||list).classList.add('seen')));
     tabs.forEach(t => t.addEventListener('click', () => tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); document.getElementById(x.getAttribute('aria-controls')).hidden = !on; })));
   });
 
@@ -466,5 +494,22 @@ textarea{min-height:96px;resize:vertical}
 <a class="wa" href="https://wa.me/918588858874?text=Hi%20Moonlight%2C%20I%20want%20a%20quote%20for%20lighters." target="_blank" rel="noopener" aria-label="Chat with Moonlight on WhatsApp">
 <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3z"/><path fill="#25d366" d="M22.6 19.1c-.4-.2-2.1-1-2.4-1.1-.3-.1-.6-.2-.8.2-.2.4-.9 1.1-1.1 1.3-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.6.1-.3 0-.5 0-.7l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-1 .5-.3.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.2 2.6 4 6.4 5.6 2.5 1 3.4 1.1 4.7.9.8-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.4-.3-.8-.5z"/></svg>
 <span>WhatsApp us</span></a>
+<script>
+{
+const HI={"Get a quote": "कोटेशन लें", "Electronic & windproof lighter manufacturer · New Delhi · Made in India": "इलेक्ट्रॉनिक और विंडप्रूफ लाइटर निर्माता · नई दिल्ली · मेड इन इंडिया", "Lighters that light first time, every time.": "ऐसे लाइटर जो हर बार, पहली बार में जलें।", "We make gas lighters from start to finish in our own factory in India. Choose from slim and windproof models in many colours, or get your own brand made by the most trusted OEM manufacturer in India. Your secret is our secret.": "हम भारत में अपनी फैक्ट्री में शुरू से अंत तक गैस लाइटर बनाते हैं। कई रंगों में स्लिम और विंडप्रूफ मॉडल चुनें, या भारत के सबसे भरोसेमंद OEM निर्माता से अपना ब्रांड बनवाएँ। आपका राज़, हमारा राज़।", "Welcoming dealers, distributors and wholesalers.": "डीलर, डिस्ट्रीब्यूटर और होलसेलर का स्वागत है।", "Request a quote": "कोटेशन माँगें", "See products": "प्रोडक्ट देखें", "Move your mouse or finger over the lighters": "लाइटर पर माउस या उंगली घुमाएँ", "Since 2024": "2024 से", "Supplying all India": "पूरे भारत में सप्लाई", "Delivery in 5–7 days": "5–7 दिन में डिलीवरी", "Bright colours. Steady flame.": "चमकीले रंग। स्थिर लौ।", "Choose your lighter.": "अपना लाइटर चुनें।", "Two best-selling models, plus custom lighters made for your brand.": "दो सबसे ज़्यादा बिकने वाले मॉडल, और आपके ब्रांड के लिए कस्टम लाइटर।", "Model 063": "मॉडल 063", "Slim 78 mm": "स्लिम 78 mm", "Model 028": "मॉडल 028", "Windproof": "विंडप्रूफ", "For brands": "ब्रांड के लिए", "Custom & private label": "कस्टम और प्राइवेट लेबल", "Slim, light and made for the pocket. The 063 has electric spark ignition, an adjustable flame and a glazed body in sparkle or transparent colours.": "पतला, हल्का और जेब के लिए बना। 063 में इलेक्ट्रिक स्पार्क इग्निशन, एडजस्टेबल लौ और स्पार्कल या ट्रांसपेरेंट रंगों में ग्लेज़्ड बॉडी है।", "Size: 78 × 20 × 12 mm": "साइज़: 78 × 20 × 12 mm", "Electric spark ignition": "इलेक्ट्रिक स्पार्क इग्निशन", "Sparkle or transparent, 5 colours": "स्पार्कल या ट्रांसपेरेंट, 5 रंग", "Pack size: 1,000 pcs per carton": "पैकिंग: 1,000 पीस प्रति कार्टन", "See colours": "रंग देखें", "The parts": "पुर्ज़े", "Coming together": "जुड़ते हुए", "Assembled": "तैयार", "Ready to light": "जलाने के लिए तैयार", "Lit and windproof": "जलता हुआ और विंडप्रूफ", "Every Moonlight 063 Slim is built from these parts. Each one is checked before assembly.": "हर Moonlight 063 स्लिम इन्हीं पुर्ज़ों से बनता है। जोड़ने से पहले हर पुर्ज़ा जाँचा जाता है।", "The sparkle tank, piezo igniter, metal head and push button are fitted together in our own factory.": "स्पार्कल टैंक, पीज़ो इग्नाइटर, मेटल हेड और पुश बटन हमारी अपनी फैक्ट्री में जोड़े जाते हैं।", "A finished Moonlight 063 Slim, ready for gas filling and testing.": "तैयार Moonlight 063 स्लिम, गैस भरने और टेस्टिंग के लिए तैयार।", "Electric spark ignition and an adjustable flame, in a slim 78 mm body.": "पतली 78 mm बॉडी में इलेक्ट्रिक स्पार्क इग्निशन और एडजस्टेबल लौ।", "Seven parts go into every Moonlight 028. Each one is checked before assembly.": "हर Moonlight 028 में सात पुर्ज़े लगते हैं। जोड़ने से पहले हर पुर्ज़ा जाँचा जाता है।", "The gas tank, igniter, valve, lever, button and hood are fitted together in our own factory.": "गैस टैंक, इग्नाइटर, वाल्व, लीवर, बटन और हुड हमारी अपनी फैक्ट्री में जोड़े जाते हैं।", "A finished Moonlight 028, ready for gas filling and testing.": "तैयार Moonlight 028, गैस भरने और टेस्टिंग के लिए तैयार।", "A blue jet flame that keeps burning in the wind.": "नीली जेट लौ जो हवा में भी जलती रहती है।", "Sparkle gas tank": "स्पार्कल गैस टैंक", "Piezo igniter": "पीज़ो इग्नाइटर", "Seal": "सील", "Spring": "स्प्रिंग", "Flame lever": "फ्लेम लीवर", "Push button": "पुश बटन", "Metal head": "मेटल हेड", "Electric spark": "इलेक्ट्रिक स्पार्क", "Lights with one press, no flint wheel.": "एक बार दबाने पर जलता है, फ्लिंट व्हील नहीं।", "Adjustable flame": "एडजस्टेबल लौ", "Soft regular flame you can set higher or lower.": "नरम सामान्य लौ, जिसे आप ऊँचा या नीचा कर सकते हैं।", "Glazed body": "ग्लेज़्ड बॉडी", "Transparent tank with a sparkle finish, in many colours.": "स्पार्कल फिनिश वाला ट्रांसपेरेंट टैंक, कई रंगों में।", "100% quality inspected": "100% क्वालिटी जाँच", "Every lighter is checked before packing.": "पैकिंग से पहले हर लाइटर जाँचा जाता है।", "Slim enough for a shirt pocket.": "शर्ट की जेब में आने लायक पतला।", "Colour options": "रंग विकल्प", "Five colours, each with a matching push button and a silver head. Choose a sparkle finish or plain transparent.": "पाँच रंग, हर एक में मैचिंग पुश बटन और सिल्वर हेड। स्पार्कल फिनिश या सादा ट्रांसपेरेंट चुनें।", "Sparkle": "स्पार्कल", "Transparent": "ट्रांसपेरेंट", "Blue": "नीला", "Yellow": "पीला", "Green": "हरा", "Black": "काला", "Red": "लाल", "Purple": "बैंगनी", "Gold": "गोल्ड", "Built for the outdoors. The 028’s blue jet flame stays lit in the wind, and its clear body shows the gas level at a glance. Also available in multiple sticker designs.": "बाहर के इस्तेमाल के लिए बना। 028 की नीली जेट लौ हवा में भी जलती रहती है, और इसकी पारदर्शी बॉडी में गैस एक नज़र में दिखती है। कई स्टिकर डिज़ाइन में भी उपलब्ध।", "Size: 80 × 20 × 12 mm": "साइज़: 80 × 20 × 12 mm", "Blue jet flame, adjustable, electric spark ignition": "नीली जेट लौ, एडजस्टेबल, इलेक्ट्रिक स्पार्क इग्निशन", "5 transparent colours, or white with sticker designs": "5 ट्रांसपेरेंट रंग, या स्टिकर डिज़ाइन वाला सफ़ेद", "Transparent gas tank": "ट्रांसपेरेंट गैस टैंक", "Gas valve": "गैस वाल्व", "Button base": "बटन बेस", "Windproof hood": "विंडप्रूफ हुड", "Blue jet flame": "नीली जेट लौ", "A focused, hot flame that is easy to aim.": "तेज़ और गर्म लौ, जिसे निशाने पर लगाना आसान है।", "Set the flame higher or lower as you need.": "ज़रूरत के हिसाब से लौ ऊँची या नीची करें।", "Keeps burning outdoors and in the wind.": "बाहर और हवा में भी जलता रहता है।", "Lights with one press.": "एक बार दबाने पर जलता है।", "Transparent glazed body": "ट्रांसपेरेंट ग्लेज़्ड बॉडी", "Shows the gas level at a glance.": "गैस एक नज़र में दिखती है।", "Fits easily in a pocket.": "आसानी से जेब में आ जाता है।", "Transparent bodies in five bright colours, or white bodies with sticker designs.": "पाँच चमकीले रंगों में ट्रांसपेरेंट बॉडी, या स्टिकर डिज़ाइन वाली सफ़ेद बॉडी।", "Transparent colours": "ट्रांसपेरेंट रंग", "Sticker designs": "स्टिकर डिज़ाइन", "Design 1 · Playing cards": "डिज़ाइन 1 · ताश के पत्ते", "Design 2 · Apple": "डिज़ाइन 2 · ऐप्पल", "Your brand on the lighters.": "लाइटर पर आपका ब्रांड।", "Send your logo and colours. We make a sample, produce in batches in our own factory, and pack it your way.": "अपना लोगो और रंग भेजें। हम सैंपल बनाते हैं, अपनी फैक्ट्री में बैच में उत्पादन करते हैं, और आपके तरीके से पैक करते हैं।", "Share your design": "अपना डिज़ाइन भेजें", "Send your logo, colours and the quantity you need.": "अपना लोगो, रंग और ज़रूरी मात्रा भेजें।", "Approve a sample": "सैंपल पास करें", "We make a sample lighter for you to check.": "हम आपके देखने के लिए एक सैंपल लाइटर बनाते हैं।", "We produce": "हम बनाते हैं", "Moulding, welding, gas filling and checks in our factory.": "हमारी फैक्ट्री में मोल्डिंग, वेल्डिंग, गैस फिलिंग और जाँच।", "Packed & dispatched": "पैक और डिस्पैच", "In trays or in your own cartons, ready to ship.": "ट्रे में या आपके अपने कार्टन में, भेजने के लिए तैयार।", "Frequently asked questions": "अक्सर पूछे जाने वाले सवाल", "About Moonlight, our lighters and ordering.": "Moonlight, हमारे लाइटर और ऑर्डर के बारे में।", "Are you a lighter manufacturer or a trader?": "क्या आप लाइटर निर्माता हैं या ट्रेडर?", "We are a manufacturer. Moonlight lighters are made from start to finish in our own factory in New Delhi, India, by MOONLIGHT TECHNOLOGY LLP.": "हम निर्माता हैं। Moonlight लाइटर MOONLIGHT TECHNOLOGY LLP द्वारा नई दिल्ली, भारत में हमारी अपनी फैक्ट्री में शुरू से अंत तक बनाए जाते हैं।", "Which lighters do you make?": "आप कौन से लाइटर बनाते हैं?", "Two main models: the 063 Slim electronic lighter (78 × 20 × 12 mm, adjustable flame, sparkle or transparent body in 5 colours) and the 028 Windproof lighter (80 × 20 × 12 mm, blue jet flame, transparent colours or sticker designs). We also make custom lighters for brands.": "दो मुख्य मॉडल: 063 स्लिम इलेक्ट्रॉनिक लाइटर (78 × 20 × 12 mm, एडजस्टेबल लौ, 5 रंगों में स्पार्कल या ट्रांसपेरेंट बॉडी) और 028 विंडप्रूफ लाइटर (80 × 20 × 12 mm, नीली जेट लौ, ट्रांसपेरेंट रंग या स्टिकर डिज़ाइन)। हम ब्रांड के लिए कस्टम लाइटर भी बनाते हैं।", "Do you make private label (OEM) lighters with our brand?": "क्या आप हमारे ब्रांड के साथ प्राइवेट लेबल (OEM) लाइटर बनाते हैं?", "Yes. Send us your logo and colours, we make a sample for your approval, then produce in batches in our own factory and pack it your way. Your secret is our secret.": "हाँ। अपना लोगो और रंग भेजें, हम आपकी मंज़ूरी के लिए सैंपल बनाते हैं, फिर अपनी फैक्ट्री में बैच में उत्पादन करते हैं और आपके तरीके से पैक करते हैं। आपका राज़, हमारा राज़।", "Are your lighters ISI certified?": "क्या आपके लाइटर ISI प्रमाणित हैं?", "Yes. Our lighters are ISI certified to IS/ISO 9994 (licence CM/L-8530138817). We are also DGFT registered and a Make in India manufacturer.": "हाँ। हमारे लाइटर IS/ISO 9994 के अनुसार ISI प्रमाणित हैं (लाइसेंस CM/L-8530138817)। हम DGFT रजिस्टर्ड और मेक इन इंडिया निर्माता भी हैं।", "How are the lighters packed?": "लाइटर कैसे पैक होते हैं?", "1,000 pieces per carton.": "प्रति कार्टन 1,000 पीस।", "Do you deliver across India, and how fast?": "क्या आप पूरे भारत में डिलीवरी करते हैं, और कितनी जल्दी?", "Yes, we supply all over India. Orders are usually delivered in 5–7 days.": "हाँ, हम पूरे भारत में सप्लाई करते हैं। ऑर्डर आमतौर पर 5–7 दिन में पहुँच जाते हैं।", "How do I get a price quote?": "मैं रेट का कोटेशन कैसे लूँ?", "Fill our inquiry form with the model, colours and quantity you need, or call / WhatsApp us on +91 85888 58874 or +91 85888 58890.": "हमारा इन्क्वायरी फॉर्म मॉडल, रंग और ज़रूरी मात्रा के साथ भरें, या +91 85888 58874 या +91 85888 58890 पर कॉल / WhatsApp करें।", "Ready to order?": "ऑर्डर करने के लिए तैयार?", "Tell us the model, colours and quantity. Fill the inquiry form and we’ll send you a quote.": "हमें मॉडल, रंग और मात्रा बताएँ। इन्क्वायरी फॉर्म भरें और हम आपको कोटेशन भेजेंगे।", "Delivery:": "डिलीवरी:", "5–7 days · Supplying all India": "5–7 दिन · पूरे भारत में सप्लाई", "WhatsApp / phone:": "WhatsApp / फ़ोन:", "Email:": "ईमेल:", "Factory:": "फैक्ट्री:", "New Delhi, India": "नई दिल्ली, भारत", "ISI certified": "ISI प्रमाणित", "IS/ISO 9994 · Licence CM/L-8530138817": "IS/ISO 9994 · लाइसेंस CM/L-8530138817", "Inquiry form": "इन्क्वायरी फॉर्म", "Share your details, the models, colours and quantity you need. It takes about a minute, and our team will get back to you with a quote.": "अपनी जानकारी, ज़रूरी मॉडल, रंग और मात्रा भेजें। इसमें लगभग एक मिनट लगता है, और हमारी टीम कोटेशन के साथ आपसे संपर्क करेगी।", "Fill the inquiry form": "इन्क्वायरी फॉर्म भरें", "WhatsApp us": "WhatsApp करें", "ISI · DGFT · Make in India": "ISI · DGFT · मेक इन इंडिया", "Joker": "जोकर", "Q ♠ Queen": "Q ♠ बेगम", "J ♦ Jack": "J ♦ ग़ुलाम", "A ♠ Ace": "A ♠ इक्का", "K ♣ King": "K ♣ बादशाह", "MOONLIGHT TECHNOLOGY LLP · GSTIN 07ACDFM1252D1ZP · ISI licence CM/L-8530138817": "MOONLIGHT TECHNOLOGY LLP · GSTIN 07ACDFM1252D1ZP · ISI लाइसेंस CM/L-8530138817", "Tap to see transparent colours": "ट्रांसपेरेंट रंग देखने के लिए टैप करें", "Tap to see sticker designs": "स्टिकर डिज़ाइन देखने के लिए टैप करें", "Chat on WhatsApp": "WhatsApp पर बात करें"};let L='en';const nodes=[];
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;if(!p||p.tagName==='SCRIPT'||p.tagName==='STYLE'||p.closest('.lang'))return 2;return n.nodeValue.trim()?1:2}});
+while(w.nextNode())nodes.push([w.currentNode,w.currentNode.nodeValue]);
+window.tr=s=>L==='hi'&&HI[s]||s;
+function apply(l){L=l;document.documentElement.lang=l==='hi'?'hi':'en-IN';
+  const rev={};for(const k in HI)rev[HI[k]]=k;
+  for(const n of nodes){const o=n[1],m=o.match(/^(\s*)([\s\S]*?)(\s*)$/),k=m[2].replace(/\s+/g,' ');n[0].nodeValue=l==='hi'&&HI[k]?m[1]+HI[k]+m[3]:o;}
+  document.querySelectorAll('.asm-cap b,.asm-cap p').forEach(e=>{const t=e.textContent;const en=rev[t]||t;e.textContent=l==='hi'&&HI[en]||en;});
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+  try{localStorage.setItem('ml-lang',l)}catch(e){}}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>apply(b.dataset.l)));
+let saved='en';try{saved=localStorage.getItem('ml-lang')||'en'}catch(e){}
+if(saved==='hi')apply('hi');
+}
+</script>
 </body>
 </html>
